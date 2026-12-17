@@ -16,12 +16,12 @@ Importar a raiz do repositório com framework **Other**. O `vercel.json` define 
 | Serviço | Instalação e configuração especializada | Arte de divulgação |
 | Chaveiro automotivo | Abertura de portas (rápido, seguro e sem danos); cópias de chaves codificadas; chave canivete (conversão e cópias); chaves automotivas nacionais e importadas | Arte "Auto Chaves - Chaveiro Automotivo", mesmo WhatsApp |
 | Pedido | Incluir o chaveiro automotivo e manter as fechaduras digitais; só um nome no topo (ficou Flash Lock) | Áudios do cliente (16/12/2026) e Leandro (17/12/2026) |
-| Garantia | 1 ano | Arte de divulgação |
+| Garantia | 1 ano na fechadura (até 3 anos conforme o modelo) e 90 dias na instalação | Arte de divulgação e site antigo |
+| Mais informações | Recursos das fechaduras, tipos de porta, processo de instalação, serviços automotivos e regiões atendidas (Rio, Niterói, São Gonçalo e Região dos Lagos) | Site antigo do cliente (digitallocksolucoes.com.br), sem nome e endereço, pedido em 17/12/2026 |
 | WhatsApp | (21) 97260-8360 (`wa.me/5521972608360`) | Arte de divulgação |
 
 ## Confirmar com o cliente
 
-- Cidade, bairros atendidos e endereço (o site não cita cidade).
 - Horário de atendimento.
 - Marcas e modelos de fechadura que vendem ou instalam, e se vendem a fechadura junto.
 - Logo em alta resolução (o atual foi recortado da arte).

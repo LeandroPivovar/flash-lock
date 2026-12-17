@@ -246,3 +246,40 @@ h3 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; font-size: 1.3
 
 .brand__logo { display: block; height: 52px; width: auto; background: #05080f; border-radius: 10px; }
 @media (max-width: 720px) { .brand__logo { height: 44px; } }
+
+/* Vantagens */
+.why { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
+.why__head { display: flex; flex-direction: column; gap: 20px; position: sticky; top: 120px; }
+.why__head h2 { max-width: 14ch; }
+.why__head p { color: var(--muted); max-width: 40ch; }
+.why__list { margin: 0; display: grid; gap: 10px; }
+.why__list div { padding: 22px 26px; background: var(--surface); border-radius: 10px; display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px; }
+.why__list dt { font-family: "Archivo", Arial, sans-serif; font-weight: 800; font-size: 1.2rem; letter-spacing: -.01em; }
+.why__list dd { margin: 0; color: var(--muted); }
+/* Como funciona */
+.how { display: flex; flex-direction: column; gap: 44px; align-items: flex-start; }
+.how h2 { max-width: 16ch; }
+.how__steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; width: 100%; counter-reset: none; }
+.how__steps li { display: flex; flex-direction: column; gap: 12px; padding-top: 22px; border-top: 3px solid var(--accent); }
+.how__n { font-family: "Archivo", Arial, sans-serif; font-weight: 800; font-size: 3.2rem; line-height: 1; color: var(--accent); letter-spacing: -.04em; }
+.how__steps p { color: var(--muted); }
+/* Situações do carro */
+.cases__head { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: end; }
+.cases__head h2 { max-width: 15ch; }
+.cases__head p { color: var(--muted); max-width: 44ch; }
+.cases__list { list-style: none; margin: 52px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 40px; }
+.cases__list li { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.cases__list p { color: var(--muted); max-width: 42ch; }
+.cases__link { display: inline-flex; align-items: center; gap: .5em; min-height: 48px; font-weight: 700; color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--accent); }
+.cases__link:hover { color: var(--accent); }
+@media (max-width: 900px) {
+  .why, .cases__head { grid-template-columns: 1fr; gap: 24px; }
+  .why__head { position: static; }
+  .how__steps { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
+  .cases__list { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .why__list div { grid-template-columns: 1fr; gap: 6px; }
+  .how__steps { grid-template-columns: 1fr; }
+  .cases__list { grid-template-columns: 1fr; gap: 36px; }
+}
